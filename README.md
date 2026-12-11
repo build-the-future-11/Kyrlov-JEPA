@@ -1,5 +1,7 @@
 # Kyrlov research workspace
 
+[Computational overview and recorded source provenance](COMPUTATIONAL_GUIDE.md)
+
 This workspace contains Spectral Krylov-JEPA (`spectral-krylov-jepa/`) and the
 separate Free-Physics/LMOP-JEPA study (`research/free-physics-jepa/`).
 
