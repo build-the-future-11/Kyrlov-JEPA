@@ -1,40 +1,23 @@
-# Kyrlov research workspace
+# Spectral Krylov-JEPA
 
-[Computational overview and recorded source provenance](COMPUTATIONAL_GUIDE.md)
+A numerical machine-learning research workspace exploring Krylov/Lanczos trajectories as self-supervised training inputs for eigenstate prediction.
 
-This workspace contains Spectral Krylov-JEPA (`spectral-krylov-jepa/`) and the
-separate Free-Physics/LMOP-JEPA study (`research/free-physics-jepa/`).
+## Quick start
 
-## Public evidence boundary
+Use Python 3.10+ in a fresh virtual environment, from the repository root:
 
-At this exact repository revision, the tracked public package contains the
-27 September ASTRA engineering/control evidence, technical report, result
-summaries, reproduction instructions, and claim/limitation ledgers.
+```bash
+python -m pip install -e 'spectral-krylov-jepa[dev]'
+python -m pytest spectral-krylov-jepa/tests tests -q
+```
 
-A later README edit referenced `PROJECT_COMPLETION_UPDATE_2026-09-28.md` and
-`spectral-krylov-jepa/paper/revision_20260928/README.md`, but those paths are
-not present at the same public Git revision. Until the corresponding artifacts
-and source-bound receipts are actually committed, they are not public evidence
-for a 28 September completion claim.
+For precise environment and artifact instructions, see [reproduction](spectral-krylov-jepa/REPRODUCE.md).
 
-The retained public evidence does **not** establish a general Krylov pretraining
-advantage. It includes a negative baseline audit and bounded control execution;
-submission readiness still requires the missing result package to be committed
-and reconciled with the existing claim/reproduction ledgers, plus human
-scientific review.
+## Explore the code
 
-- [Current status](STATUS.md)
-- [Historical execution report](ASTRA_FINAL_REPORT.md)
-- [Mission checklist](COMPLETION_CHECKLIST_2026-09-27.md)
-- [Exact reproduction commands](spectral-krylov-jepa/REPRODUCE.md)
-- [Technical report](spectral-krylov-jepa/paper/TECHNICAL_REPORT.md)
-- [Claim ledger](spectral-krylov-jepa/CLAIMS.md)
-- [Limitations](spectral-krylov-jepa/LIMITATIONS.md)
+- [Numerical physics and eigensolvers](spectral-krylov-jepa/src/spectral_krylov_jepa/physics/)
+- [Predictive models](spectral-krylov-jepa/src/spectral_krylov_jepa/models/)
+- [Evaluation](spectral-krylov-jepa/src/spectral_krylov_jepa/evaluation/)
+- [Source history and computational guide](COMPUTATIONAL_GUIDE.md)
 
-If a newer result package exists outside Git, commit it with its exact source,
-configuration, run receipts, retained failures, and paper linkage before
-upgrading this public status.
-
-Historical workspace audits remain available and are explicitly superseded only
-by source-bound evidence that is actually present in the repository. No
-neighboring LMOP experiment is reinterpreted by this README.
+**Status:** Bounded engineering and control evidence; no general pretraining advantage is established. [Claim ledger](spectral-krylov-jepa/CLAIMS.md) · [AI disclosure](CJSJ_AI_DISCLOSURE.md) · [Full project reference](PROJECT_REFERENCE.md)
