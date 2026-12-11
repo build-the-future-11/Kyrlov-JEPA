@@ -1,23 +1,14 @@
 # Spectral Krylov-JEPA
 
-A numerical machine-learning research workspace exploring Krylov/Lanczos trajectories as self-supervised training inputs for eigenstate prediction.
-
-## Quick start
-
-Use Python 3.10+ in a fresh virtual environment, from the repository root:
+This project asks whether inexpensive Lanczos iterations provide useful training data for learning low-energy eigenstates of Schrödinger operators.
 
 ```bash
 python -m pip install -e 'spectral-krylov-jepa[dev]'
 python -m pytest spectral-krylov-jepa/tests tests -q
 ```
 
-For precise environment and artifact instructions, see [reproduction](spectral-krylov-jepa/REPRODUCE.md).
+Browse the [eigensolvers](spectral-krylov-jepa/src/spectral_krylov_jepa/physics/), [models](spectral-krylov-jepa/src/spectral_krylov_jepa/models/) and [evaluation code](spectral-krylov-jepa/src/spectral_krylov_jepa/evaluation/).
 
-## Explore the code
+The completed controls do not establish a general advantage for this pretraining approach.
 
-- [Numerical physics and eigensolvers](spectral-krylov-jepa/src/spectral_krylov_jepa/physics/)
-- [Predictive models](spectral-krylov-jepa/src/spectral_krylov_jepa/models/)
-- [Evaluation](spectral-krylov-jepa/src/spectral_krylov_jepa/evaluation/)
-- [Source history and computational guide](COMPUTATIONAL_GUIDE.md)
-
-**Status:** Bounded engineering and control evidence; no general pretraining advantage is established. [Claim ledger](spectral-krylov-jepa/CLAIMS.md) · [AI disclosure](CJSJ_AI_DISCLOSURE.md) · [Full project reference](PROJECT_REFERENCE.md)
+[Reproduction](spectral-krylov-jepa/REPRODUCE.md) · [Claims](spectral-krylov-jepa/CLAIMS.md) · [Development history](COMPUTATIONAL_GUIDE.md) · [AI disclosure](CJSJ_AI_DISCLOSURE.md) · [Detailed documentation](PROJECT_REFERENCE.md)
